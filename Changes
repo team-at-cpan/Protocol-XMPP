@@ -1,5 +1,8 @@
 {{$NEXT}}
 
+	New features:
+	* Add XEP-0114 external component support via Protocol::XMPP::Component::*
+
 0.006     2014-08-04 19:25:04+01:00 Europe/London
 	New features:
 	* API updates to support Futures
